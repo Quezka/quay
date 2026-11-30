@@ -2,6 +2,10 @@
 
 All notable changes to Quay. Versions follow [Semantic Versioning](https://semver.org).
 
+## [0.9.3] - 2026-11-30
+
+- Tidings can be installed and updated on Windows too.
+
 ## [0.9.2] - 2026-11-30
 
 - **Start-up screen:** the app's icon and name in its own colour for a moment while it opens, like the other suite apps.
