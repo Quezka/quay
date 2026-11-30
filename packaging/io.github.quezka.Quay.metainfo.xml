@@ -41,6 +41,9 @@
 
   <!-- Newest first. Every released version needs an entry. -->
   <releases>
+    <release version="0.9.1" date="2026-11-30">
+      <description><p>No lag on Windows; the header shows when Quay is checking for updates.</p></description>
+    </release>
     <release version="0.9.0" date="2026-11-16">
       <description>
         <p>Tidings, your own news reader, joins the list.</p>

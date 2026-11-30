@@ -2,6 +2,11 @@
 
 All notable changes to Quay. Versions follow [Semantic Versioning](https://semver.org).
 
+## [0.9.1] - 2026-11-30
+
+- **No more lag on Windows.** The "Start with the computer" switch asked Windows' registry on every frame (a new process each time); now it asks once.
+- **Checking for updates shows.** While Quay looks for new versions the header says "Checking for updates…" with a spinner, instead of the button just vanishing.
+
 ## [0.9.0] - 2026-11-16
 
 - **Tidings** joins the list: your own news reader.
