@@ -2,6 +2,10 @@
 
 All notable changes to Quay. Versions follow [Semantic Versioning](https://semver.org).
 
+## [0.9.2] - 2026-11-30
+
+- **Start-up screen:** the app's icon and name in its own colour for a moment while it opens, like the other suite apps.
+
 ## [0.9.1] - 2026-11-30
 
 - **No more lag on Windows.** The "Start with the computer" switch asked Windows' registry on every frame (a new process each time); now it asks once.
