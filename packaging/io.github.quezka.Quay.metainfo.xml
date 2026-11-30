@@ -41,6 +41,9 @@
 
   <!-- Newest first. Every released version needs an entry. -->
   <releases>
+    <release version="0.9.4" date="2026-11-30">
+      <description><p>Tether on Windows too.</p></description>
+    </release>
     <release version="0.9.3" date="2026-11-30">
       <description><p>Tidings on Windows too.</p></description>
     </release>

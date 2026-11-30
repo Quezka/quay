@@ -2,6 +2,10 @@
 
 All notable changes to Quay. Versions follow [Semantic Versioning](https://semver.org).
 
+## [0.9.4] - 2026-11-30
+
+- Tether can be installed and updated on Windows too.
+
 ## [0.9.3] - 2026-11-30
 
 - Tidings can be installed and updated on Windows too.
