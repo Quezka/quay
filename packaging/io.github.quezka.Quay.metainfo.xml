@@ -41,6 +41,9 @@
 
   <!-- Newest first. Every released version needs an entry. -->
   <releases>
+    <release version="0.10.0" date="2026-12-14">
+      <description><p>A fresh look: bigger text and buttons, helpful empty pages, dialog buttons always visible, and screens that fit small laptops.</p></description>
+    </release>
     <release version="0.9.4" date="2026-11-30">
       <description><p>Tether on Windows too.</p></description>
     </release>
